@@ -15,4 +15,3 @@ spec:
   type: service
   lifecycle: experimental
   owner: group:default/developer-experience
-  system: revenue-cloud
